@@ -11,11 +11,19 @@ assembly pixel — это мини-компилятор которым можн�
 - генерация байт-кода
 - CLI-интерфейс
 
+## Функции
+
+- LOAD РЕГИСТР ЗНАЧЕНИЕ
+- ADD РЕГИСТР1 РЕГИСТР2
+- PRINT РЕГИСТР
+- CLEAR РЕГИСТР
+- HALT
+
 ## Установка
 
 Склонируйте репозиторий и запустите:
 
 ```bash
-git clone https://github.com/yourname/assembly-pixel.git
+git clone https://github.com/gemnibro/assembly-pixel.git
 cd assembly-pixel
 python main.py
